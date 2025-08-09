@@ -1,0 +1,30 @@
+{
+  "rewards": [
+    {
+      "type": "points",
+      "min": 10,
+      "max": 50,
+      "dropRate": 0.5
+    },
+    {
+      "type": "baht",
+      "min": 5,
+      "max": 20,
+      "dropRate": 0.3
+    },
+    {
+      "type": "item",
+      "items": [
+        "📝 Premium Pen",
+        "📚 Study Notebook",
+        "⭐ Achievement Sticker",
+        "🏆 Merit Badge",
+        "🎯 Focus Charm",
+        "📐 Math Ruler",
+        "🖍️ Color Markers",
+        "📎 Organizational Clips"
+      ],
+      "dropRate": 0.2
+    }
+  ]
+}
